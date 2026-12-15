@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T19:32:35.824Z",
+  "updatedAt": "2026-12-15T19:32:44.821Z",
   "problems": [
     {
       "frontendId": "26",
@@ -44,6 +44,26 @@
           "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.py",
           "sha": "199ef075dc8d9a5f18b351b2ec164521995ad40b",
           "lastSyncedAt": "2026-12-15T19:32:32.089Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1992",
+      "title": "Find All Groups of Farmland",
+      "slug": "find-all-groups-of-farmland",
+      "problemName": "1992-find-all-groups-of-farmland",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+      "folderPath": "1992-find-all-groups-of-farmland/",
+      "readmePath": "1992-find-all-groups-of-farmland/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1992-find-all-groups-of-farmland.py",
+          "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.py",
+          "sha": "b0a6b3d676d7d811b80715b0e7f84567ba93213f",
+          "lastSyncedAt": "2026-12-15T19:32:44.821Z"
         }
       ]
     }
