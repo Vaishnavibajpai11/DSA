@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T19:32:44.821Z",
+  "updatedAt": "2026-12-16T12:41:02.391Z",
   "problems": [
     {
       "frontendId": "26",
@@ -64,6 +64,26 @@
           "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.py",
           "sha": "b0a6b3d676d7d811b80715b0e7f84567ba93213f",
           "lastSyncedAt": "2026-12-15T19:32:44.821Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3738",
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "problemName": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "folderPath": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "readmePath": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py",
+          "path": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py",
+          "sha": "1ad16904f2bff404b0431a00792eb405c5b05059",
+          "lastSyncedAt": "2026-12-16T12:41:02.391Z"
         }
       ]
     }
