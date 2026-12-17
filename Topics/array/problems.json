@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T16:26:50.807Z",
+  "updatedAt": "2026-12-17T16:27:09.957Z",
   "problems": [
     {
       "frontendId": "26",
@@ -64,6 +64,26 @@
           "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.py",
           "sha": "6a491e788b883ce3ac18792b2dca6d826f882faf",
           "lastSyncedAt": "2026-12-17T16:25:08.397Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1254",
+      "title": "Number of Closed Islands",
+      "slug": "number-of-closed-islands",
+      "problemName": "1254-number-of-closed-islands",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-closed-islands/",
+      "folderPath": "1254-number-of-closed-islands/",
+      "readmePath": "1254-number-of-closed-islands/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1254-number-of-closed-islands.py",
+          "path": "1254-number-of-closed-islands/1254-number-of-closed-islands.py",
+          "sha": "ba2898a9940e7d8665bc223adb43e949ae5a6091",
+          "lastSyncedAt": "2026-12-17T16:27:09.957Z"
         }
       ]
     },
