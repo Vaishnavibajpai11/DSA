@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T13:11:45.817Z",
+  "updatedAt": "2026-12-17T13:12:58.320Z",
   "problems": [
     {
       "frontendId": "1480",
@@ -24,6 +24,26 @@
           "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.py",
           "sha": "199ef075dc8d9a5f18b351b2ec164521995ad40b",
           "lastSyncedAt": "2026-12-17T13:11:45.817Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "2256-minimum-average-difference/",
+      "readmePath": "2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2256-minimum-average-difference.py",
+          "path": "2256-minimum-average-difference/2256-minimum-average-difference.py",
+          "sha": "a4ac4381cbde53deba93fcc40ec9525e1ccd7f4a",
+          "lastSyncedAt": "2026-12-17T13:12:58.320Z"
         }
       ]
     }
