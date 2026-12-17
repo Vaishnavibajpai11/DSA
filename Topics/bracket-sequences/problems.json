@@ -5,7 +5,7 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-17T16:30:06.110Z",
+  "updatedAt": "2026-12-17T16:30:32.105Z",
   "problems": [
     {
       "frontendId": "22",
@@ -24,6 +24,26 @@
           "path": "0022-generate-parentheses/0022-generate-parentheses.cpp",
           "sha": "3132af6ad2099c0c5ebe6948a95113019cc876be",
           "lastSyncedAt": "2026-12-17T16:30:06.110Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "32",
+      "title": "Longest Valid Parentheses",
+      "slug": "longest-valid-parentheses",
+      "problemName": "0032-longest-valid-parentheses",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-valid-parentheses/",
+      "folderPath": "0032-longest-valid-parentheses/",
+      "readmePath": "0032-longest-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0032-longest-valid-parentheses.cpp",
+          "path": "0032-longest-valid-parentheses/0032-longest-valid-parentheses.cpp",
+          "sha": "8cbbcf9cbd7363ddb5237e5b9d8b597c0638bc29",
+          "lastSyncedAt": "2026-12-17T16:30:32.105Z"
         }
       ]
     }
