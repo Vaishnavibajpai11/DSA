@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-15T19:32:44.821Z",
+  "updatedAt": "2026-12-17T13:11:56.424Z",
   "problems": [
     {
       "frontendId": "1992",
@@ -23,7 +23,7 @@
           "filename": "1992-find-all-groups-of-farmland.py",
           "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.py",
           "sha": "b0a6b3d676d7d811b80715b0e7f84567ba93213f",
-          "lastSyncedAt": "2026-12-15T19:32:44.821Z"
+          "lastSyncedAt": "2026-12-17T13:11:56.424Z"
         }
       ]
     }
