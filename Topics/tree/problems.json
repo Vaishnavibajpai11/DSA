@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-17T16:29:45.515Z",
+  "updatedAt": "2026-12-17T16:30:45.960Z",
   "problems": [
     {
       "frontendId": "105",
@@ -24,6 +24,26 @@
           "path": "0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.cpp",
           "sha": "d4e89e057468f64bd9db5d27d8e21209cb4b7ca2",
           "lastSyncedAt": "2026-12-17T16:29:45.515Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "112",
+      "title": "Path Sum",
+      "slug": "path-sum",
+      "problemName": "0112-path-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/path-sum/",
+      "folderPath": "0112-path-sum/",
+      "readmePath": "0112-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0112-path-sum.cpp",
+          "path": "0112-path-sum/0112-path-sum.cpp",
+          "sha": "a7068e11754d1f17e31529ce3b47c10bacdf9f9f",
+          "lastSyncedAt": "2026-12-17T16:30:45.960Z"
         }
       ]
     }
