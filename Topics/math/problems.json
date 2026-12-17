@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T13:13:55.375Z",
+  "updatedAt": "2026-12-17T16:24:36.144Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -43,7 +43,7 @@
           "filename": "3732-maximum-product-of-three-elements-after-one-replacement.py",
           "path": "3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.py",
           "sha": "d54d8247a6a693b0d77552f5168a2c9cd2560ae5",
-          "lastSyncedAt": "2026-12-17T13:12:30.777Z"
+          "lastSyncedAt": "2026-12-17T16:24:36.144Z"
         }
       ]
     }
