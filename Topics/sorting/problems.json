@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T16:26:20.593Z",
+  "updatedAt": "2026-12-17T16:26:41.905Z",
   "problems": [
+    {
+      "frontendId": "462",
+      "title": "Minimum Moves to Equal Array Elements II",
+      "slug": "minimum-moves-to-equal-array-elements-ii",
+      "problemName": "0462-minimum-moves-to-equal-array-elements-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/",
+      "folderPath": "0462-minimum-moves-to-equal-array-elements-ii/",
+      "readmePath": "0462-minimum-moves-to-equal-array-elements-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0462-minimum-moves-to-equal-array-elements-ii.py",
+          "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.py",
+          "sha": "7547d582a8300d46a517c2cec5272f06f4fad062",
+          "lastSyncedAt": "2026-12-17T16:26:41.905Z"
+        }
+      ]
+    },
     {
       "frontendId": "1202",
       "title": "Smallest String With Swaps",
