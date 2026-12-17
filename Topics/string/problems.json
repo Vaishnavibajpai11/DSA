@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T16:29:27.383Z",
+  "updatedAt": "2026-12-17T16:29:33.319Z",
   "problems": [
+    {
+      "frontendId": "10",
+      "title": "Regular Expression Matching",
+      "slug": "regular-expression-matching",
+      "problemName": "0010-regular-expression-matching",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/regular-expression-matching/",
+      "folderPath": "0010-regular-expression-matching/",
+      "readmePath": "0010-regular-expression-matching/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0010-regular-expression-matching.cpp",
+          "path": "0010-regular-expression-matching/0010-regular-expression-matching.cpp",
+          "sha": "9936aea68b221b2d2d59033f3990d7abdcb52c00",
+          "lastSyncedAt": "2026-12-17T16:29:33.319Z"
+        }
+      ]
+    },
     {
       "frontendId": "58",
       "title": "Length of Last Word",
