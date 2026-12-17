@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T16:28:42.745Z",
+  "updatedAt": "2026-12-17T16:29:11.734Z",
   "problems": [
     {
       "frontendId": "26",
@@ -44,6 +44,26 @@
           "path": "0075-sort-colors/0075-sort-colors.py",
           "sha": "c5b3c0da6de14f41fac1b35ea078199b34388e8f",
           "lastSyncedAt": "2026-12-17T16:28:12.339Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "80",
+      "title": "Remove Duplicates from Sorted Array II",
+      "slug": "remove-duplicates-from-sorted-array-ii",
+      "problemName": "0080-remove-duplicates-from-sorted-array-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/",
+      "folderPath": "0080-remove-duplicates-from-sorted-array-ii/",
+      "readmePath": "0080-remove-duplicates-from-sorted-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0080-remove-duplicates-from-sorted-array-ii.c",
+          "path": "0080-remove-duplicates-from-sorted-array-ii/0080-remove-duplicates-from-sorted-array-ii.c",
+          "sha": "e62c893923d64d4bb0007717db2d890489d3b8f8",
+          "lastSyncedAt": "2026-12-17T16:29:11.734Z"
         }
       ]
     },
