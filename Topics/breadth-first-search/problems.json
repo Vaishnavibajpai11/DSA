@@ -5,8 +5,28 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-17T16:30:45.960Z",
+  "updatedAt": "2026-12-17T16:32:19.426Z",
   "problems": [
+    {
+      "frontendId": "101",
+      "title": "Symmetric Tree",
+      "slug": "symmetric-tree",
+      "problemName": "0101-symmetric-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/symmetric-tree/",
+      "folderPath": "0101-symmetric-tree/",
+      "readmePath": "0101-symmetric-tree/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0101-symmetric-tree.c",
+          "path": "0101-symmetric-tree/0101-symmetric-tree.c",
+          "sha": "f26dc1ecf99258c5b49773a6095701ff47621ee7",
+          "lastSyncedAt": "2026-12-17T16:32:19.426Z"
+        }
+      ]
+    },
     {
       "frontendId": "112",
       "title": "Path Sum",
