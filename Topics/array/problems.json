@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T16:31:37.708Z",
+  "updatedAt": "2026-12-17T16:31:46.154Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0041-first-missing-positive/0041-first-missing-positive.c",
           "sha": "c39701a4d028bfa7bf95c1599130d10e01c140e0",
           "lastSyncedAt": "2026-12-17T16:31:37.708Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "51",
+      "title": "N-Queens",
+      "slug": "n-queens",
+      "problemName": "0051-n-queens",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/n-queens/",
+      "folderPath": "0051-n-queens/",
+      "readmePath": "0051-n-queens/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0051-n-queens.cpp",
+          "path": "0051-n-queens/0051-n-queens.cpp",
+          "sha": "dafddc785f93e9f19baaa9da422ddea714460d39",
+          "lastSyncedAt": "2026-12-17T16:31:46.154Z"
         }
       ]
     },
