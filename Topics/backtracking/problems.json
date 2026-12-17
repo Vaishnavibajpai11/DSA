@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-17T16:30:06.110Z",
+  "updatedAt": "2026-12-17T16:31:14.146Z",
   "problems": [
     {
       "frontendId": "22",
@@ -24,6 +24,26 @@
           "path": "0022-generate-parentheses/0022-generate-parentheses.cpp",
           "sha": "3132af6ad2099c0c5ebe6948a95113019cc876be",
           "lastSyncedAt": "2026-12-17T16:30:06.110Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "52",
+      "title": "N-Queens II",
+      "slug": "n-queens-ii",
+      "problemName": "0052-n-queens-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/n-queens-ii/",
+      "folderPath": "0052-n-queens-ii/",
+      "readmePath": "0052-n-queens-ii/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0052-n-queens-ii.c",
+          "path": "0052-n-queens-ii/0052-n-queens-ii.c",
+          "sha": "e2a96dddab4254b5ac371a2da1a19c71923c382c",
+          "lastSyncedAt": "2026-12-17T16:31:14.146Z"
         }
       ]
     }
