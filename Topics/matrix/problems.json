@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T16:24:25.308Z",
+  "updatedAt": "2026-12-17T16:26:50.807Z",
   "problems": [
     {
       "frontendId": "1992",
@@ -44,6 +44,26 @@
           "path": "2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.py",
           "sha": "73dcfe47f7aea88bef2474b30cf346dba4b55aad",
           "lastSyncedAt": "2026-12-17T16:24:25.308Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3882",
+      "title": "Minimum XOR Path in a Grid",
+      "slug": "minimum-xor-path-in-a-grid",
+      "problemName": "3882-minimum-xor-path-in-a-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-xor-path-in-a-grid/",
+      "folderPath": "3882-minimum-xor-path-in-a-grid/",
+      "readmePath": "3882-minimum-xor-path-in-a-grid/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3882-minimum-xor-path-in-a-grid.py",
+          "path": "3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.py",
+          "sha": "3b23a596b3c78397ec7287b01ee084acd1f66c8c",
+          "lastSyncedAt": "2026-12-17T16:26:50.807Z"
         }
       ]
     }
