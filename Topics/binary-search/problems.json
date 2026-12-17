@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-17T16:25:24.100Z",
+  "updatedAt": "2026-12-17T16:26:20.593Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -24,6 +24,26 @@
           "path": "1201-ugly-number-iii/1201-ugly-number-iii.py",
           "sha": "78dba70ba173b8739a2a47645700994cb716ff74",
           "lastSyncedAt": "2026-12-17T16:25:24.100Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1385",
+      "title": "Find the Distance Value Between Two Arrays",
+      "slug": "find-the-distance-value-between-two-arrays",
+      "problemName": "1385-find-the-distance-value-between-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-distance-value-between-two-arrays/",
+      "folderPath": "1385-find-the-distance-value-between-two-arrays/",
+      "readmePath": "1385-find-the-distance-value-between-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1385-find-the-distance-value-between-two-arrays.py",
+          "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.py",
+          "sha": "74cce140b28fffb05243797a93c01b8ed0bd971b",
+          "lastSyncedAt": "2026-12-17T16:26:20.593Z"
         }
       ]
     }
