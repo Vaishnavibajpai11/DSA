@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T13:13:30.681Z",
+  "updatedAt": "2026-12-17T13:14:37.005Z",
   "problems": [
     {
       "frontendId": "26",
@@ -124,6 +124,26 @@
           "path": "2256-minimum-average-difference/2256-minimum-average-difference.py",
           "sha": "a4ac4381cbde53deba93fcc40ec9525e1ccd7f4a",
           "lastSyncedAt": "2026-12-17T13:12:58.320Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3105",
+      "title": "Longest Strictly Increasing or Strictly Decreasing Subarray",
+      "slug": "longest-strictly-increasing-or-strictly-decreasing-subarray",
+      "problemName": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/",
+      "folderPath": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray/",
+      "readmePath": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py",
+          "path": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py",
+          "sha": "d7ed8dde5c3c62d40ee43cb4b579b0453da55cd3",
+          "lastSyncedAt": "2026-12-17T13:14:37.005Z"
         }
       ]
     },
