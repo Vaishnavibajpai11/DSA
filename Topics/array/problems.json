@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T16:25:49.274Z",
+  "updatedAt": "2026-12-17T16:25:55.492Z",
   "problems": [
     {
       "frontendId": "26",
@@ -144,6 +144,26 @@
           "path": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py",
           "sha": "d7ed8dde5c3c62d40ee43cb4b579b0453da55cd3",
           "lastSyncedAt": "2026-12-17T16:25:49.274Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3693",
+      "title": "Climbing Stairs II",
+      "slug": "climbing-stairs-ii",
+      "problemName": "3693-climbing-stairs-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs-ii/",
+      "folderPath": "3693-climbing-stairs-ii/",
+      "readmePath": "3693-climbing-stairs-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3693-climbing-stairs-ii.py",
+          "path": "3693-climbing-stairs-ii/3693-climbing-stairs-ii.py",
+          "sha": "cab2ca637ae86eac759aecc0a0e69afcaad92c80",
+          "lastSyncedAt": "2026-12-17T16:25:55.492Z"
         }
       ]
     },
