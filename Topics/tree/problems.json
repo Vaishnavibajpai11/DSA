@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-17T16:32:32.455Z",
+  "updatedAt": "2026-12-17T16:32:43.281Z",
   "problems": [
     {
       "frontendId": "100",
@@ -44,6 +44,26 @@
           "path": "0101-symmetric-tree/0101-symmetric-tree.c",
           "sha": "f26dc1ecf99258c5b49773a6095701ff47621ee7",
           "lastSyncedAt": "2026-12-17T16:32:19.426Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "104",
+      "title": "Maximum Depth of Binary Tree",
+      "slug": "maximum-depth-of-binary-tree",
+      "problemName": "0104-maximum-depth-of-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+      "folderPath": "0104-maximum-depth-of-binary-tree/",
+      "readmePath": "0104-maximum-depth-of-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0104-maximum-depth-of-binary-tree.c",
+          "path": "0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.c",
+          "sha": "b7a3d857f35750f5ca763a09dccd5e8f9da58401",
+          "lastSyncedAt": "2026-12-17T16:32:43.281Z"
         }
       ]
     },
