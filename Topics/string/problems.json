@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T16:27:41.069Z",
+  "updatedAt": "2026-12-17T16:29:20.643Z",
   "problems": [
+    {
+      "frontendId": "65",
+      "title": "Valid Number",
+      "slug": "valid-number",
+      "problemName": "0065-valid-number",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-number/",
+      "folderPath": "0065-valid-number/",
+      "readmePath": "0065-valid-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0065-valid-number.cpp",
+          "path": "0065-valid-number/0065-valid-number.cpp",
+          "sha": "76b172808c8ed2aef05c69d88961ef44a32e6d30",
+          "lastSyncedAt": "2026-12-17T16:29:20.643Z"
+        }
+      ]
+    },
     {
       "frontendId": "1202",
       "title": "Smallest String With Swaps",
