@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T13:11:40.701Z",
+  "updatedAt": "2026-12-17T13:12:13.533Z",
   "problems": [
+    {
+      "frontendId": "2088",
+      "title": "Count Fertile Pyramids in a Land",
+      "slug": "count-fertile-pyramids-in-a-land",
+      "problemName": "2088-count-fertile-pyramids-in-a-land",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+      "folderPath": "2088-count-fertile-pyramids-in-a-land/",
+      "readmePath": "2088-count-fertile-pyramids-in-a-land/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2088-count-fertile-pyramids-in-a-land.py",
+          "path": "2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.py",
+          "sha": "73dcfe47f7aea88bef2474b30cf346dba4b55aad",
+          "lastSyncedAt": "2026-12-17T13:12:13.533Z"
+        }
+      ]
+    },
     {
       "frontendId": "3738",
       "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
