@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T16:29:33.319Z",
+  "updatedAt": "2026-12-17T16:30:06.110Z",
   "problems": [
     {
       "frontendId": "10",
@@ -24,6 +24,26 @@
           "path": "0010-regular-expression-matching/0010-regular-expression-matching.cpp",
           "sha": "9936aea68b221b2d2d59033f3990d7abdcb52c00",
           "lastSyncedAt": "2026-12-17T16:29:33.319Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "22",
+      "title": "Generate Parentheses",
+      "slug": "generate-parentheses",
+      "problemName": "0022-generate-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/generate-parentheses/",
+      "folderPath": "0022-generate-parentheses/",
+      "readmePath": "0022-generate-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0022-generate-parentheses.cpp",
+          "path": "0022-generate-parentheses/0022-generate-parentheses.cpp",
+          "sha": "3132af6ad2099c0c5ebe6948a95113019cc876be",
+          "lastSyncedAt": "2026-12-17T16:30:06.110Z"
         }
       ]
     },
