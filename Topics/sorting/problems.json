@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T16:26:41.905Z",
+  "updatedAt": "2026-12-17T16:28:12.339Z",
   "problems": [
+    {
+      "frontendId": "75",
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "problemName": "0075-sort-colors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+      "folderPath": "0075-sort-colors/",
+      "readmePath": "0075-sort-colors/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0075-sort-colors.py",
+          "path": "0075-sort-colors/0075-sort-colors.py",
+          "sha": "c5b3c0da6de14f41fac1b35ea078199b34388e8f",
+          "lastSyncedAt": "2026-12-17T16:28:12.339Z"
+        }
+      ]
+    },
     {
       "frontendId": "462",
       "title": "Minimum Moves to Equal Array Elements II",
