@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T16:25:24.100Z",
+  "updatedAt": "2026-12-17T16:26:33.401Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -44,6 +44,26 @@
           "path": "3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.py",
           "sha": "d54d8247a6a693b0d77552f5168a2c9cd2560ae5",
           "lastSyncedAt": "2026-12-17T16:24:36.144Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3736",
+      "title": "Minimum Moves to Equal Array Elements III",
+      "slug": "minimum-moves-to-equal-array-elements-iii",
+      "problemName": "3736-minimum-moves-to-equal-array-elements-iii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/",
+      "folderPath": "3736-minimum-moves-to-equal-array-elements-iii/",
+      "readmePath": "3736-minimum-moves-to-equal-array-elements-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3736-minimum-moves-to-equal-array-elements-iii.py",
+          "path": "3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.py",
+          "sha": "055829d6c927cc40ad076f8d4c609122a82c1f78",
+          "lastSyncedAt": "2026-12-17T16:26:33.401Z"
         }
       ]
     }
