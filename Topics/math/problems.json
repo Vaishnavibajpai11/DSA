@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "math",
+    "name": "Math",
+    "tagId": "8"
+  },
+  "updatedAt": "2026-12-17T13:12:30.777Z",
+  "problems": [
+    {
+      "frontendId": "3732",
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "problemName": "3732-maximum-product-of-three-elements-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+      "folderPath": "3732-maximum-product-of-three-elements-after-one-replacement/",
+      "readmePath": "3732-maximum-product-of-three-elements-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3732-maximum-product-of-three-elements-after-one-replacement.py",
+          "path": "3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.py",
+          "sha": "d54d8247a6a693b0d77552f5168a2c9cd2560ae5",
+          "lastSyncedAt": "2026-12-17T13:12:30.777Z"
+        }
+      ]
+    }
+  ]
+}
