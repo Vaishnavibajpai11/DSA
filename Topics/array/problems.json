@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T16:27:09.957Z",
+  "updatedAt": "2026-12-17T16:27:33.946Z",
   "problems": [
     {
       "frontendId": "26",
@@ -344,6 +344,26 @@
           "path": "3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.py",
           "sha": "3b23a596b3c78397ec7287b01ee084acd1f66c8c",
           "lastSyncedAt": "2026-12-17T16:26:50.807Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3942",
+      "title": "Minimum Operations to Sort a Permutation",
+      "slug": "minimum-operations-to-sort-a-permutation",
+      "problemName": "3942-minimum-operations-to-sort-a-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/",
+      "folderPath": "3942-minimum-operations-to-sort-a-permutation/",
+      "readmePath": "3942-minimum-operations-to-sort-a-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3942-minimum-operations-to-sort-a-permutation.py",
+          "path": "3942-minimum-operations-to-sort-a-permutation/3942-minimum-operations-to-sort-a-permutation.py",
+          "sha": "9e67705a431ff227e09acd3833a09cde3ffd8c5c",
+          "lastSyncedAt": "2026-12-17T16:27:33.946Z"
         }
       ]
     }
