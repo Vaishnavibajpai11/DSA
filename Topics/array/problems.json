@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T16:25:55.492Z",
+  "updatedAt": "2026-12-17T16:26:04.520Z",
   "problems": [
     {
       "frontendId": "26",
@@ -124,6 +124,26 @@
           "path": "2256-minimum-average-difference/2256-minimum-average-difference.py",
           "sha": "a4ac4381cbde53deba93fcc40ec9525e1ccd7f4a",
           "lastSyncedAt": "2026-12-17T16:24:50.429Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2747",
+      "title": "Count Zero Request Servers",
+      "slug": "count-zero-request-servers",
+      "problemName": "2747-count-zero-request-servers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-zero-request-servers/",
+      "folderPath": "2747-count-zero-request-servers/",
+      "readmePath": "2747-count-zero-request-servers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2747-count-zero-request-servers.py",
+          "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.py",
+          "sha": "15c1bb84bdcccea965d866016bfa5444442eaec1",
+          "lastSyncedAt": "2026-12-17T16:26:04.520Z"
         }
       ]
     },
