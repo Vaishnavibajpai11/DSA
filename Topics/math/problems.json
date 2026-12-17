@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-17T16:26:41.905Z",
+  "updatedAt": "2026-12-17T16:27:25.321Z",
   "problems": [
     {
       "frontendId": "462",
@@ -44,6 +44,26 @@
           "path": "1201-ugly-number-iii/1201-ugly-number-iii.py",
           "sha": "78dba70ba173b8739a2a47645700994cb716ff74",
           "lastSyncedAt": "2026-12-17T16:25:24.100Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2409",
+      "title": "Count Days Spent Together",
+      "slug": "count-days-spent-together",
+      "problemName": "2409-count-days-spent-together",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-days-spent-together/",
+      "folderPath": "2409-count-days-spent-together/",
+      "readmePath": "2409-count-days-spent-together/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2409-count-days-spent-together.py",
+          "path": "2409-count-days-spent-together/2409-count-days-spent-together.py",
+          "sha": "1de9cf8cc4809e5f154d90d6f115ee50d66d4c95",
+          "lastSyncedAt": "2026-12-17T16:27:25.321Z"
         }
       ]
     },
