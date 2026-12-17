@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T16:24:09.552Z",
+  "updatedAt": "2026-12-17T16:24:46.286Z",
   "problems": [
     {
       "frontendId": "26",
@@ -43,7 +43,7 @@
           "filename": "3983-subsequence-after-one-replacement.py",
           "path": "3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.py",
           "sha": "82b5a89531a5b65f64122cc1e883bebf654bebdb",
-          "lastSyncedAt": "2026-12-17T13:12:50.106Z"
+          "lastSyncedAt": "2026-12-17T16:24:46.286Z"
         }
       ]
     }
