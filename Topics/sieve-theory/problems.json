@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sieve-theory",
+    "name": "Sieve Theory",
+    "tagId": "122048"
+  },
+  "updatedAt": "2026-12-17T16:27:46.532Z",
+  "problems": [
+    {
+      "frontendId": "204",
+      "title": "Count Primes",
+      "slug": "count-primes",
+      "problemName": "0204-count-primes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
+      "folderPath": "0204-count-primes/",
+      "readmePath": "0204-count-primes/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0204-count-primes.py",
+          "path": "0204-count-primes/0204-count-primes.py",
+          "sha": "ac9ad90d1052590a42f806a1ceffb9df0742d8dc",
+          "lastSyncedAt": "2026-12-17T16:27:46.532Z"
+        }
+      ]
+    }
+  ]
+}
