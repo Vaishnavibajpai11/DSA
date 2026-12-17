@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "matrix",
+    "name": "Matrix",
+    "tagId": "61053"
+  },
+  "updatedAt": "2026-12-17T13:11:56.424Z",
+  "problems": [
+    {
+      "frontendId": "1992",
+      "title": "Find All Groups of Farmland",
+      "slug": "find-all-groups-of-farmland",
+      "problemName": "1992-find-all-groups-of-farmland",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+      "folderPath": "1992-find-all-groups-of-farmland/",
+      "readmePath": "1992-find-all-groups-of-farmland/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1992-find-all-groups-of-farmland.py",
+          "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.py",
+          "sha": "b0a6b3d676d7d811b80715b0e7f84567ba93213f",
+          "lastSyncedAt": "2026-12-17T13:11:56.424Z"
+        }
+      ]
+    }
+  ]
+}
