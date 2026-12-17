@@ -5,8 +5,28 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-17T16:27:09.957Z",
+  "updatedAt": "2026-12-17T16:30:45.960Z",
   "problems": [
+    {
+      "frontendId": "112",
+      "title": "Path Sum",
+      "slug": "path-sum",
+      "problemName": "0112-path-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/path-sum/",
+      "folderPath": "0112-path-sum/",
+      "readmePath": "0112-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0112-path-sum.cpp",
+          "path": "0112-path-sum/0112-path-sum.cpp",
+          "sha": "a7068e11754d1f17e31529ce3b47c10bacdf9f9f",
+          "lastSyncedAt": "2026-12-17T16:30:45.960Z"
+        }
+      ]
+    },
     {
       "frontendId": "1202",
       "title": "Smallest String With Swaps",
