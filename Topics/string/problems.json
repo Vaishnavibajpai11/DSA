@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T13:13:30.681Z",
+  "updatedAt": "2026-12-17T13:14:29.670Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -64,6 +64,26 @@
           "path": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py",
           "sha": "e5d207f5497e266217dffc30de123e526090cbcb",
           "lastSyncedAt": "2026-12-17T13:13:06.717Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2914",
+      "title": "Minimum Number of Changes to Make Binary String Beautiful",
+      "slug": "minimum-number-of-changes-to-make-binary-string-beautiful",
+      "problemName": "2914-minimum-number-of-changes-to-make-binary-string-beautiful",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/",
+      "folderPath": "2914-minimum-number-of-changes-to-make-binary-string-beautiful/",
+      "readmePath": "2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2914-minimum-number-of-changes-to-make-binary-string-beautiful.py",
+          "path": "2914-minimum-number-of-changes-to-make-binary-string-beautiful/2914-minimum-number-of-changes-to-make-binary-string-beautiful.py",
+          "sha": "9b3a31f54e1ba2a8e9f7afa1f5ee4b7da8953b1e",
+          "lastSyncedAt": "2026-12-17T13:14:29.670Z"
         }
       ]
     },
