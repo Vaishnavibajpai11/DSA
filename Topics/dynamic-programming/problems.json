@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T16:24:54.736Z",
+  "updatedAt": "2026-12-17T16:25:55.492Z",
   "problems": [
     {
       "frontendId": "2086",
@@ -44,6 +44,26 @@
           "path": "2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.py",
           "sha": "73dcfe47f7aea88bef2474b30cf346dba4b55aad",
           "lastSyncedAt": "2026-12-17T16:24:25.308Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3693",
+      "title": "Climbing Stairs II",
+      "slug": "climbing-stairs-ii",
+      "problemName": "3693-climbing-stairs-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs-ii/",
+      "folderPath": "3693-climbing-stairs-ii/",
+      "readmePath": "3693-climbing-stairs-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3693-climbing-stairs-ii.py",
+          "path": "3693-climbing-stairs-ii/3693-climbing-stairs-ii.py",
+          "sha": "cab2ca637ae86eac759aecc0a0e69afcaad92c80",
+          "lastSyncedAt": "2026-12-17T16:25:55.492Z"
         }
       ]
     },
