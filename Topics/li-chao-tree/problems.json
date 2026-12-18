@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "li-chao-tree",
+    "name": "Li Chao Tree",
+    "tagId": "122042"
+  },
+  "updatedAt": "2026-12-18T17:33:05.051Z",
+  "problems": [
+    {
+      "frontendId": "3500",
+      "title": "Minimum Cost to Divide Array Into Subarrays",
+      "slug": "minimum-cost-to-divide-array-into-subarrays",
+      "problemName": "3500-minimum-cost-to-divide-array-into-subarrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+      "folderPath": "3500-minimum-cost-to-divide-array-into-subarrays/",
+      "readmePath": "3500-minimum-cost-to-divide-array-into-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3500-minimum-cost-to-divide-array-into-subarrays.py",
+          "path": "3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.py",
+          "sha": "ac0118a1dc947263e956406da75d843601c5b0a1",
+          "lastSyncedAt": "2026-12-18T17:33:05.051Z"
+        }
+      ]
+    }
+  ]
+}
