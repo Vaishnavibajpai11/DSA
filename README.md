@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 54 | 17 | 27 | 10 |
+| 55 | 17 | 28 | 10 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 9 days | 9 days | 32 |
+| 10 days | 10 days | 33 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-05 | 1 |
 | 2026-12-07 | 1 |
@@ -29,13 +28,14 @@ Contains topicwise list of solved problems.
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 33 | 61% |
-| String | 14 | 26% |
+| Array | 34 | 62% |
+| String | 14 | 25% |
 | Dynamic Programming | 11 | 20% |
 | Sorting | 8 | 15% |
 | Binary Tree | 7 | 13% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 36 |
+| [Array](Topics/array/) | 37 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 7 |
 | [Binary Tree](Topics/binary-tree/) | 7 |
@@ -72,6 +72,7 @@ Contains topicwise list of solved problems.
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Math](Topics/math/) | 7 |
 | [Matrix](Topics/matrix/) | 4 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 2 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Primality Test](Topics/primality-test/) | 1 |
@@ -82,7 +83,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 8 |
-| [Stack](Topics/stack/) | 2 |
+| [Stack](Topics/stack/) | 3 |
 | [String](Topics/string/) | 14 |
 | [Tree](Topics/tree/) | 7 |
 | [Two Pointers](Topics/two-pointers/) | 7 |
