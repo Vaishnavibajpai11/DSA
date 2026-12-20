@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "monotonic-stack",
+    "name": "Monotonic Stack",
+    "tagId": "61054"
+  },
+  "updatedAt": "2026-12-20T16:48:14.407Z",
+  "problems": [
+    {
+      "frontendId": "2104",
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "problemName": "2104-sum-of-subarray-ranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+      "folderPath": "2104-sum-of-subarray-ranges/",
+      "readmePath": "2104-sum-of-subarray-ranges/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2104-sum-of-subarray-ranges.py",
+          "path": "2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.py",
+          "sha": "a824854eac7e95aca0d98d0fdf7118dafababaf3",
+          "lastSyncedAt": "2026-12-20T16:48:14.407Z"
+        }
+      ]
+    }
+  ]
+}
