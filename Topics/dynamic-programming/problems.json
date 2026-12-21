@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-18T17:33:05.051Z",
+  "updatedAt": "2026-12-21T17:01:57.317Z",
   "problems": [
     {
       "frontendId": "10",
@@ -104,6 +104,26 @@
           "path": "0123-best-time-to-buy-and-sell-stock-iii/0123-best-time-to-buy-and-sell-stock-iii.cpp",
           "sha": "33a7f6382c41e5e0ee170cc295e112f97b21754f",
           "lastSyncedAt": "2026-12-17T16:30:23.191Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2060",
+      "title": "Check if an Original String Exists Given Two Encoded Strings",
+      "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+      "problemName": "2060-check-if-an-original-string-exists-given-two-encoded-strings",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+      "folderPath": "2060-check-if-an-original-string-exists-given-two-encoded-strings/",
+      "readmePath": "2060-check-if-an-original-string-exists-given-two-encoded-strings/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2060-check-if-an-original-string-exists-given-two-encoded-strings.py",
+          "path": "2060-check-if-an-original-string-exists-given-two-encoded-strings/2060-check-if-an-original-string-exists-given-two-encoded-strings.py",
+          "sha": "ea72ef3486b635a9a3274eee69c8fcdee6126d7c",
+          "lastSyncedAt": "2026-12-21T17:01:57.317Z"
         }
       ]
     },
