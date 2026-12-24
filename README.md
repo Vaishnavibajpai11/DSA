@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 56 | 17 | 28 | 11 |
+| 58 | 17 | 29 | 12 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 11 days | 11 days | 34 |
+| 2 days | 11 days | 36 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-05 | 1 |
-| 2026-12-07 | 1 |
 | 2026-12-08 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
@@ -29,21 +27,23 @@ Contains topicwise list of solved problems.
 | 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
+| 2026-12-23 | 1 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 34 | 61% |
-| String | 15 | 27% |
-| Dynamic Programming | 12 | 21% |
+| Array | 34 | 59% |
+| String | 16 | 28% |
+| Dynamic Programming | 13 | 22% |
+| Math | 8 | 14% |
 | Sorting | 8 | 14% |
-| Binary Tree | 7 | 13% |
-| Depth-First Search | 7 | 13% |
-| Math | 7 | 13% |
-| Tree | 7 | 13% |
-| Binary Search | 6 | 11% |
-| Breadth-First Search | 6 | 11% |
+| Binary Tree | 7 | 12% |
+| Depth-First Search | 7 | 12% |
+| Hash Table | 7 | 12% |
+| Tree | 7 | 12% |
+| Binary Search | 6 | 10% |
 
 ## Topics
 
@@ -56,21 +56,22 @@ Contains topicwise list of solved problems.
 | [Binary Tree](Topics/binary-tree/) | 7 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
+| [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 7 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 8 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 12 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 13 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 3 |
-| [Hash Table](Topics/hash-table/) | 6 |
+| [Hash Table](Topics/hash-table/) | 8 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
-| [Math](Topics/math/) | 7 |
+| [Math](Topics/math/) | 8 |
 | [Matrix](Topics/matrix/) | 4 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 2 |
@@ -84,7 +85,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 8 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 15 |
+| [String](Topics/string/) | 16 |
 | [Tree](Topics/tree/) | 7 |
 | [Two Pointers](Topics/two-pointers/) | 7 |
 | [Union-Find](Topics/union-find/) | 2 |
