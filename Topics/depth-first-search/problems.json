@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-17T16:32:43.281Z",
+  "updatedAt": "2026-12-25T16:22:58.493Z",
   "problems": [
     {
       "frontendId": "100",
@@ -104,6 +104,26 @@
           "path": "0112-path-sum/0112-path-sum.cpp",
           "sha": "a7068e11754d1f17e31529ce3b47c10bacdf9f9f",
           "lastSyncedAt": "2026-12-17T16:30:45.960Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "672",
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "problemName": "0672-bulb-switcher-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+      "folderPath": "0672-bulb-switcher-ii/",
+      "readmePath": "0672-bulb-switcher-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0672-bulb-switcher-ii.py",
+          "path": "0672-bulb-switcher-ii/0672-bulb-switcher-ii.py",
+          "sha": "8f10950fed7382fcc2124537bff26246dba16785",
+          "lastSyncedAt": "2026-12-25T16:22:58.493Z"
         }
       ]
     },
