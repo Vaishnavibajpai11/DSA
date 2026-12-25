@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T16:29:01.473Z",
+  "updatedAt": "2026-12-25T16:22:58.493Z",
   "problems": [
     {
       "frontendId": "29",
@@ -24,6 +24,26 @@
           "path": "0029-divide-two-integers/0029-divide-two-integers.cpp",
           "sha": "b61cc5155b9660026fabd42874b8af97658c9efd",
           "lastSyncedAt": "2026-12-17T16:29:01.473Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "672",
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "problemName": "0672-bulb-switcher-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+      "folderPath": "0672-bulb-switcher-ii/",
+      "readmePath": "0672-bulb-switcher-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0672-bulb-switcher-ii.py",
+          "path": "0672-bulb-switcher-ii/0672-bulb-switcher-ii.py",
+          "sha": "8f10950fed7382fcc2124537bff26246dba16785",
+          "lastSyncedAt": "2026-12-25T16:22:58.493Z"
         }
       ]
     },
