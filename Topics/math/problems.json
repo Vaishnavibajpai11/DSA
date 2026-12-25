@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-24T16:45:59.225Z",
+  "updatedAt": "2026-12-25T16:22:58.493Z",
   "problems": [
     {
       "frontendId": "29",
@@ -84,6 +84,26 @@
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.py",
           "sha": "7547d582a8300d46a517c2cec5272f06f4fad062",
           "lastSyncedAt": "2026-12-17T16:26:41.905Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "672",
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "problemName": "0672-bulb-switcher-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+      "folderPath": "0672-bulb-switcher-ii/",
+      "readmePath": "0672-bulb-switcher-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0672-bulb-switcher-ii.py",
+          "path": "0672-bulb-switcher-ii/0672-bulb-switcher-ii.py",
+          "sha": "8f10950fed7382fcc2124537bff26246dba16785",
+          "lastSyncedAt": "2026-12-25T16:22:58.493Z"
         }
       ]
     },
