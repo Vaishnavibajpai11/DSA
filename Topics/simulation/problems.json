@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T16:25:00.701Z",
+  "updatedAt": "2026-12-26T17:40:33.006Z",
   "problems": [
     {
       "frontendId": "3561",
@@ -24,6 +24,26 @@
           "path": "3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.py",
           "sha": "da03a4555be86726ff4b47f0a9f6749bd9e31f68",
           "lastSyncedAt": "2026-12-17T16:25:00.701Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "3842-toggle-light-bulbs/",
+      "readmePath": "3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3842-toggle-light-bulbs.py",
+          "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.py",
+          "sha": "2187ee5086e68522a818e4c689caeb2de19b083e",
+          "lastSyncedAt": "2026-12-26T17:40:33.006Z"
         }
       ]
     }
