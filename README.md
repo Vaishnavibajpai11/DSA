@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 60 | 18 | 30 | 12 |
+| 61 | 19 | 30 | 12 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 11 days | 38 |
+| 5 days | 11 days | 39 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 35 | 58% |
-| String | 16 | 27% |
-| Dynamic Programming | 13 | 22% |
-| Math | 9 | 15% |
+| Array | 35 | 57% |
+| String | 17 | 28% |
+| Dynamic Programming | 13 | 21% |
+| Math | 10 | 16% |
 | Sorting | 9 | 15% |
 | Depth-First Search | 8 | 13% |
 | Hash Table | 8 | 13% |
-| Binary Tree | 7 | 12% |
-| Breadth-First Search | 7 | 12% |
-| Tree | 7 | 12% |
+| Binary Tree | 7 | 11% |
+| Breadth-First Search | 7 | 11% |
+| Tree | 7 | 11% |
 
 ## Topics
 
@@ -71,7 +71,7 @@ Contains topicwise list of solved problems.
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
-| [Math](Topics/math/) | 9 |
+| [Math](Topics/math/) | 10 |
 | [Matrix](Topics/matrix/) | 4 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 2 |
@@ -81,11 +81,11 @@ Contains topicwise list of solved problems.
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 2 |
+| [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 9 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 16 |
+| [String](Topics/string/) | 17 |
 | [Tree](Topics/tree/) | 7 |
 | [Two Pointers](Topics/two-pointers/) | 7 |
 | [Union-Find](Topics/union-find/) | 2 |
