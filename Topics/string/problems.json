@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-23T04:17:28.392Z",
+  "updatedAt": "2026-12-27T14:44:48.624Z",
   "problems": [
     {
       "frontendId": "10",
@@ -304,6 +304,26 @@
           "path": "3863-minimum-operations-to-sort-a-string/3863-minimum-operations-to-sort-a-string.py",
           "sha": "bf77aae5d73e2243c0ce06f835192527e614140e",
           "lastSyncedAt": "2026-12-17T16:27:41.069Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3894-traffic-signal-color.py",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.py",
+          "sha": "fdea1040572f3f110650fa9ddf863380f9675cd1",
+          "lastSyncedAt": "2026-12-27T14:44:48.624Z"
         }
       ]
     },
