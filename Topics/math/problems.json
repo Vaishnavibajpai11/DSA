@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-25T16:22:58.493Z",
+  "updatedAt": "2026-12-27T14:44:48.624Z",
   "problems": [
     {
       "frontendId": "29",
@@ -184,6 +184,26 @@
           "path": "3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.py",
           "sha": "055829d6c927cc40ad076f8d4c609122a82c1f78",
           "lastSyncedAt": "2026-12-17T16:26:33.401Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3894-traffic-signal-color.py",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.py",
+          "sha": "fdea1040572f3f110650fa9ddf863380f9675cd1",
+          "lastSyncedAt": "2026-12-27T14:44:48.624Z"
         }
       ]
     }
