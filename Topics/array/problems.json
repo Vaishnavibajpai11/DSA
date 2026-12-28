@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-28T15:44:49.868Z",
+  "updatedAt": "2026-12-28T16:00:38.827Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.py",
           "sha": "7547d582a8300d46a517c2cec5272f06f4fad062",
           "lastSyncedAt": "2026-12-17T16:26:41.905Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "724",
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "problemName": "0724-find-pivot-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-pivot-index/",
+      "folderPath": "0724-find-pivot-index/",
+      "readmePath": "0724-find-pivot-index/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0724-find-pivot-index.py",
+          "path": "0724-find-pivot-index/0724-find-pivot-index.py",
+          "sha": "fb846f941ffea4b9660e6986b4809931c7ffe3c8",
+          "lastSyncedAt": "2026-12-28T16:00:38.827Z"
         }
       ]
     },
