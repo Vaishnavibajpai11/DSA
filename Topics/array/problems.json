@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-26T17:40:33.006Z",
+  "updatedAt": "2026-12-28T15:44:49.868Z",
   "problems": [
     {
       "frontendId": "1",
@@ -764,6 +764,26 @@
           "path": "3942-minimum-operations-to-sort-a-permutation/3942-minimum-operations-to-sort-a-permutation.py",
           "sha": "9e67705a431ff227e09acd3833a09cde3ffd8c5c",
           "lastSyncedAt": "2026-12-17T16:27:33.946Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3964",
+      "title": "Minimum Lights to Illuminate a Road",
+      "slug": "minimum-lights-to-illuminate-a-road",
+      "problemName": "3964-minimum-lights-to-illuminate-a-road",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+      "folderPath": "3964-minimum-lights-to-illuminate-a-road/",
+      "readmePath": "3964-minimum-lights-to-illuminate-a-road/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3964-minimum-lights-to-illuminate-a-road.py",
+          "path": "3964-minimum-lights-to-illuminate-a-road/3964-minimum-lights-to-illuminate-a-road.py",
+          "sha": "9c4a8d732f8b50977c93768c7609f0d1a69b4364",
+          "lastSyncedAt": "2026-12-28T15:44:49.868Z"
         }
       ]
     }
