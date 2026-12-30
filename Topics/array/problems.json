@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-28T16:00:38.827Z",
+  "updatedAt": "2026-12-30T14:04:50.066Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,14 @@
           "path": "0001-two-sum/0001-two-sum.cpp",
           "sha": "ea646c60e5a350cc9f49457dd0b0424f2424daf0",
           "lastSyncedAt": "2026-12-17T16:28:52.951Z"
+        },
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0001-two-sum.py",
+          "path": "0001-two-sum/0001-two-sum.py",
+          "sha": "16549f1d254b2b97bb6cd6526214864263f3f177",
+          "lastSyncedAt": "2026-12-30T14:04:50.066Z"
         }
       ]
     },
