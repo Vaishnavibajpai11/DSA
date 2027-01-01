@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 64 | 21 | 31 | 12 |
+| 65 | 22 | 31 | 12 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 11 days | 41 |
+| 2 days | 11 days | 42 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-27 | 1 |
 | 2026-12-28 | 2 |
 | 2026-12-31 | 1 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 37 | 58% |
-| String | 17 | 27% |
+| Array | 37 | 57% |
+| String | 17 | 26% |
 | Dynamic Programming | 13 | 20% |
-| Math | 10 | 16% |
+| Math | 10 | 15% |
 | Sorting | 9 | 14% |
-| Depth-First Search | 8 | 13% |
-| Hash Table | 8 | 13% |
+| Depth-First Search | 8 | 12% |
+| Hash Table | 8 | 12% |
+| Binary Search | 7 | 11% |
 | Binary Tree | 7 | 11% |
 | Breadth-First Search | 7 | 11% |
-| Tree | 7 | 11% |
 
 ## Topics
 
@@ -52,7 +52,7 @@ Contains topicwise list of solved problems.
 | [Algorithm X](Topics/algorithm-x/) | 2 |
 | [Array](Topics/array/) | 40 |
 | [Backtracking](Topics/backtracking/) | 3 |
-| [Binary Search](Topics/binary-search/) | 7 |
+| [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Tree](Topics/binary-tree/) | 7 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
@@ -70,6 +70,7 @@ Contains topicwise list of solved problems.
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Table](Topics/hash-table/) | 9 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
+| [Interactive](Topics/interactive/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Math](Topics/math/) | 10 |
