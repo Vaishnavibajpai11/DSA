@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 65 | 22 | 31 | 12 |
+| 66 | 23 | 31 | 12 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 11 days | 42 |
+| 3 days | 11 days | 43 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-28 | 2 |
 | 2026-12-31 | 1 |
 | 2027-01-01 | 1 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 37 | 57% |
-| String | 17 | 26% |
+| Array | 37 | 56% |
+| String | 18 | 27% |
 | Dynamic Programming | 13 | 20% |
 | Math | 10 | 15% |
+| Hash Table | 9 | 14% |
 | Sorting | 9 | 14% |
 | Depth-First Search | 8 | 12% |
-| Hash Table | 8 | 12% |
 | Binary Search | 7 | 11% |
 | Binary Tree | 7 | 11% |
 | Breadth-First Search | 7 | 11% |
@@ -68,7 +68,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 3 |
-| [Hash Table](Topics/hash-table/) | 9 |
+| [Hash Table](Topics/hash-table/) | 10 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
@@ -87,7 +87,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 9 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 17 |
+| [String](Topics/string/) | 18 |
 | [Tree](Topics/tree/) | 7 |
 | [Two Pointers](Topics/two-pointers/) | 7 |
 | [Union-Find](Topics/union-find/) | 2 |
